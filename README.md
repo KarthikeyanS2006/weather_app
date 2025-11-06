@@ -21,6 +21,12 @@ This project focuses on clean UI design, accurate data fetching, and robust API 
 | **Location** | **Geolocator Package** | Handles device location permission and retrieval of coordinates (Latitude/Longitude). |
 | **Data Handling** | **`http` Package** | Used for making asynchronous GET requests to the OpenWeatherMap API. |
 
+
+## screenshot
+
+<h4>UI and UX</h4>
+<img width="1919" height="955" alt="image" src="https://github.com/user-attachments/assets/0a3c5f1f-aed9-4559-9bf1-5c48144616c8" />
+
 ## 🛠️ Local Setup and Installation
 
 To run this project locally, you must have the **Flutter SDK** installed and configured.
